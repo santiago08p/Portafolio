@@ -1,8 +1,8 @@
 :root {
-    --fondo: #f7f5fb;
-    --primario: #c9b7f5;
-    --primario-oscuro: #b19ae8;
-    --marco: #e8dff9;
+    --fondo: #4E80C2;
+    --primario: #644FAB;
+    --primario-oscuro: #244F4A;
+    --marco: #574525;
     --texto: #4a4a4a;
 }
 
@@ -130,3 +130,4 @@ footer {
     margin-top: 50px;
     box-shadow: 0 -3px 12px rgba(0,0,0,0.1);
 }
+
